@@ -1,20 +1,21 @@
 [
   {
-    "name": "La Montbéliarde",
+    "name": "La Festive",
     "ingredients": [
-      "Base crème",
-      "Oignons rouges",
-      "Pommes de terre",
-      "Saucisse de Montbéliard",
-      "Morbier",
-      "Après cuisson : poivre et persil",
-      "En option : sauce moutarde à l’ancienne et miel"
+      "Base : crème de champignons de Paris et de cèpes",
+      "Mozzarella",
+      "Champignons",
+      "Confit d’échalotes",
+      "Après cuisson : magret de canard séché et fumé",
+      "Noix",
+      "Roquette",
+      "Copeaux de pecorino romano"
     ],
-    "description": "Base crème, oignons rouges, pommes de terre, saucisse de Montbéliard et morbier. Après cuisson : poivre et persil. Sauce moutarde à l’ancienne et miel en option.",
+    "description": "Base : crème de champignons de Paris et de cèpes, mozzarella, champignons et confit d’échalotes. Après cuisson : magret de canard séché et fumé, noix, roquette et copeaux de pecorino romano.",
     "topSell": false,
     "monthlySpecial": true,
     "rank": 1,
-    "image": "/pizza/la-montbeliarde.png"
+    "image": "/pizza/la-festive.png"
   },
   {
     "name": "OG Pepperoni",

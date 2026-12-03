@@ -1,5 +1,23 @@
 [
   {
+    "name": "La Festive",
+    "ingredients": [
+      "Base : crème de champignons de Paris et de cèpes",
+      "Mozzarella",
+      "Champignons",
+      "Confit d’échalotes",
+      "Après cuisson : magret de canard séché et fumé",
+      "Noix",
+      "Roquette",
+      "Copeaux de pecorino romano"
+    ],
+    "description": "Base : crème de champignons de Paris et de cèpes, mozzarella, champignons et confit d’échalotes. Après cuisson : magret de canard séché et fumé, noix, roquette et copeaux de pecorino romano.",
+    "topSell": false,
+    "monthlySpecial": true,
+    "rank": 1,
+    "image": "/pizza/la-festive.png"
+  },
+  {
     "name": "OG Pepperoni",
     "ingredients": [
       "Sauce tomate",
